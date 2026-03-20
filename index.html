@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beranda 💖</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family: Arial;
+    background:#ffe6f0;
+    display:flex;
+    justify-content:center;
+}
+
+.app{
+    width:100%;
+    max-width:500px;
+    background:white;
+    min-height:100vh;
+}
+
+/* NAVBAR */
+.navbar{
+    position:sticky;
+    top:0;
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    padding:12px;
+    border-bottom:1px solid #eee;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#ff4d88;
+    font-weight:bold;
+}
+
+/* HEADER */
+.header{
+    text-align:center;
+    padding:10px;
+    color:#ff4d88;
+    font-weight:bold;
+}
+
+/* STORIES */
+.stories{
+    display:flex;
+    gap:10px;
+    padding:10px;
+    overflow-x:auto;
+}
+
+.story{
+    text-align:center;
+    font-size:12px;
+    cursor:pointer;
+}
+
+.story img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    border:3px solid #ff4d88;
+}
+
+/* POST */
+.post{
+    margin-bottom:20px;
+}
+
+.post img{
+    width:100%;
+}
+
+.post-header{
+    padding:10px;
+    color:#ff4d88;
+    font-weight:bold;
+}
+
+.caption{
+    padding:10px;
+}
+
+/* HARAPAN */
+.future{
+    margin:20px;
+    padding:20px;
+    background:#fff0f6;
+    border-radius:20px;
+    text-align:center;
+}
+
+/* STORY POPUP */
+.story-popup{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:black;
+    color:white;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+.story-popup img{
+    width:80%;
+    border-radius:20px;
+}
+
+@media(min-width:768px){
+    body{background:linear-gradient(to right,#ffd6e7,#ffeef5);}
+    .app{margin-top:20px;border-radius:20px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="navbar">
+    <a href="index.html">Beranda</a>
+    <a href="profile.html">Profile</a>
+</div>
+
+<div class="header">intan 💖</div>
+
+<!-- STORIES -->
+<div class="stories">
+    <div class="story" onclick="openStory('WhatsApp Image 2026-03-13 at 06.38.14.jpeg','Hari pertama kenalan 💕')">
+        <img src="WhatsApp Image 2026-03-13 at 06.38.14.jpeg">
+        <p>Kenalan</p>
+    </div>
+
+    <div class="story" onclick="openStory('foto2.jpg','First experience 🌸')">
+        <img src="WhatsApp Image 2026-03-13 at 04.43.55.jpeg">
+        <p>First experience</p>
+    </div>
+</div>
+
+<!-- POST -->
+<div class="post">
+    <div class="post-header">When we first meet and start relationship</div>
+    <img src="WhatsApp Image 2026-03-13 at 04.37.02.jpeg">
+    <div class="caption">aku pertama kali kenal kamu kamu anak nya lucu terus kita jadian pada tanggal 13 maret 2026 jam 04:13 </div>
+</div>
+
+<div class="post">
+    <div class="post-header">First experience</div>
+    <img src="WhatsApp Image 2026-03-13 at 04.43.55 (1).jpeg">
+    <div class="caption">first experience ku ke kamu aku ngerasa di peduli in banget di sayang aku merasa kamu adalah rumah ku aku bisa jadi diri ku sendiriku tanpa memakai topeng dewasa ku kamu udah special di mataku </div>
+</div>
+
+<div class="post">
+    <div class="post-header">ur type</div>
+    <img src="WhatsApp Image 2026-03-13 at 04.43.56.jpeg">
+    <div class="caption"> kamu suka nya cowo yang manja,cemburuan tapi menurutku kamu butuh lebih itu aku harus jadi apapun orang yang kamu sayang,bocil mu,sahabat mu,rumah kedua mu biar kamu nyaman di hidup ku  </div>
+</div>
+
+<div class="post">
+    <div class="post-header">harapan</div>
+    <img src="WhatsApp Image 2026-03-13 at 06.38.14.jpeg">
+    <div class="caption">harapan kedepan nya dari hati ku yang terdalam one day aku akan memenuhi janji ku aku sudah capek progress sendiri an,membahagiakan kamu,membikin rumah idaman,ke jepang bersama, punya anak yang lucu, keluarga cemara   </div>
+</div>
+
+<!-- HARAPAN -->
+<div class="future">
+    <h3>Untuk Kita Kedepannya 💕</h3>
+    <p>
+        Aku harap kita tetap bareng,  
+        lebih banyak cerita, lebih banyak tawa.  
+        Aku mau ini jadi cerita panjang kita 💖
+    </p>
+</div>
+
+</div>
+
+<!-- STORY POPUP -->
+<div class="story-popup" id="popup" onclick="closeStory()">
+    <img id="img">
+    <p id="text"></p>
+</div>
+
+<script>
+function openStory(img,text){
+    document.getElementById("popup").style.display="flex";
+    document.getElementById("img").src=img;
+    document.getElementById("text").innerText=text;
+}
+
+function closeStory(){
+    document.getElementById("popup").style.display="none";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Intan 💖</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family: Arial;
+    background:#ffe6f0;
+    display:flex;
+    justify-content:center;
+}
+
+.app{
+    width:100%;
+    max-width:500px;
+    background:white;
+    min-height:100vh;
+}
+
+/* NAVBAR */
+.navbar{
+    position:sticky;
+    top:0;
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    padding:12px;
+    border-bottom:1px solid #eee;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#ff4d88;
+    font-weight:bold;
+}
+
+/* PROFILE */
+.profile{
+    text-align:center;
+    padding:20px;
+}
+
+.profile img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    border:3px solid #ff4d88;
+}
+
+.bio{
+    margin-top:10px;
+    font-size:14px;
+}
+
+/* GALLERY */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:5px;
+    padding:10px;
+}
+
+.gallery img{
+    width:100%;
+    height:120px;
+    object-fit:cover;
+}
+
+@media(min-width:768px){
+    body{background:linear-gradient(to right,#ffd6e7,#ffeef5);}
+    .app{margin-top:20px;border-radius:20px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="navbar">
+    <a href="index.html">Beranda</a>
+    <a href="profile.html">Profile</a>
+</div>
+
+<div class="profile">
+    <img src="WhatsApp Image 2026-03-13 at 04.43.55 (1).jpeg">
+    <h3>Intan 💖</h3>
+    <p class="bio">
+        Kamu adalah seseorang yang paling spesial di hidup aku.  
+        Terima kasih sudah hadir 💕
+    </p>
+</div>
+
+<!-- GALLERY FOTO -->
+<div class="gallery">
+    <img src="WhatsApp Image 2026-03-13 at 06.38.14.jpeg">
+    <img src="WhatsApp Image 2026-03-13 at 04.44.00.jpeg">
+    <img src="WhatsApp Image 2026-03-13 at 04.43.57.jpeg">
+    <img src="WhatsApp Image 2026-03-13 at 09.40.34.jpeg">
+    <img src="WhatsApp Image 2026-03-13 at 04.37.02 (2).jpeg">
+    <img src="WhatsApp Image 2026-03-13 at 08.14.31 (1).jpeg">
+</div>
+
+</div>
+
+</body>
+</html>
